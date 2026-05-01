@@ -1,3 +1,84 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# =====================
+# Virtual Environment
+# =====================
 venv/
+env/
+ENV/
+.venv/
+
+# =====================
+# Django stuff
+# =====================
+*.log
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# Migrations (optional - usually NOT ignored in real projects)
+# Uncomment only if you really want clean migrations workflow
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# =====================
+# Environment variables
+# =====================
 .env
-**/__pycache__/
+.env.*
+*.env
+
+# =====================
+# IDEs / Editors
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Testing / coverage
+# =====================
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.tox/
+
+# =====================
+# Django REST / Celery (if used later)
+# =====================
+celerybeat-schedule
+celerybeat.pid
+
+# =====================
+# Logs & debug
+# =====================
+*.log
+
+# =====================
+# Docker (if you use it later)
+# =====================
+docker-compose.override.yml
+
+# =====================
+# Node (if frontend exists later)
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
